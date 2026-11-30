@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T09:36:24.919Z",
+  "generatedAt": "2026-11-30T14:25:55.428Z",
   "repo": {
     "connectorId": 22,
     "repoSlug": "nitik89/test11",
@@ -18,9 +18,24 @@
       "name": "Add laptop to Amazon cart",
       "kind": "test-case",
       "repoPath": "TC-41-Add-laptop-to-Amazon-cart.spec.ts"
+    },
+    {
+      "assetId": 902,
+      "displayId": "TC-38",
+      "name": "amazon bhai",
+      "kind": "test-case",
+      "repoPath": "TC-38-amazon-bhai.spec.ts"
     }
   ],
   "files": [
+    {
+      "assetId": 902,
+      "assetKind": "test-case",
+      "displayId": "TC-38",
+      "name": "amazon bhai",
+      "repoPath": "TC-38-amazon-bhai.spec.ts",
+      "parentAssetId": 235
+    },
     {
       "assetId": 905,
       "assetKind": "test-case",
