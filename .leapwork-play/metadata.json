@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-30T11:12:19.141Z",
+  "repo": {
+    "connectorId": 305,
+    "repoSlug": "nitik89/test11",
+    "baseBranch": "test/feature-ab"
+  },
+  "team": {
+    "assetId": 6348,
+    "displayId": "TM-1",
+    "name": "Private Mac"
+  },
+  "tree": [
+    {
+      "assetId": 23578,
+      "displayId": "FD-3",
+      "name": "Email Deletion and Trash Confirmation",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 23579,
+          "displayId": "TC-11",
+          "name": "Delete opened inbox email and verify it in Trash",
+          "kind": "test-case",
+          "repoPath": "Email Deletion and Trash Confirmation/TC-11-Delete-opened-inbox-email-and-verify-it-in-Trash.spec.ts"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "assetId": 23579,
+      "assetKind": "test-case",
+      "displayId": "TC-11",
+      "name": "Delete opened inbox email and verify it in Trash",
+      "repoPath": "Email Deletion and Trash Confirmation/TC-11-Delete-opened-inbox-email-and-verify-it-in-Trash.spec.ts",
+      "parentAssetId": 23578
+    }
+  ]
+}
