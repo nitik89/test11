@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-30T09:36:24.919Z",
+  "repo": {
+    "connectorId": 22,
+    "repoSlug": "nitik89/test11",
+    "baseBranch": "test/feature-aa"
+  },
+  "team": {
+    "assetId": 235,
+    "displayId": "TM-1",
+    "name": "BranchDeleted"
+  },
+  "tree": [
+    {
+      "assetId": 905,
+      "displayId": "TC-41",
+      "name": "Add laptop to Amazon cart",
+      "kind": "test-case",
+      "repoPath": "TC-41-Add-laptop-to-Amazon-cart.spec.ts"
+    }
+  ],
+  "files": [
+    {
+      "assetId": 905,
+      "assetKind": "test-case",
+      "displayId": "TC-41",
+      "name": "Add laptop to Amazon cart",
+      "repoPath": "TC-41-Add-laptop-to-Amazon-cart.spec.ts",
+      "parentAssetId": 235
+    }
+  ]
+}
