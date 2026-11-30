@@ -2,7 +2,7 @@ import { leapwork } from "./leapwork";
 
 leapwork.variables.set("searchAmazon", "laptop", leapwork.storage.LOCAL);
 const lw__searchAmazon = leapwork.variables.get("searchAmazon", leapwork.storage.LOCAL) as string;
-//hfdgbfdfdasfdvsdfvsd
+//hfdgbfdfdasfdvsdfvsdfsdfsd
 leapwork.variables.set("orEnterAUsZipCode", "10001", leapwork.storage.LOCAL);
 const lw__orEnterAUsZipCode = leapwork.variables.get("orEnterAUsZipCode", leapwork.storage.LOCAL) as string;
 
