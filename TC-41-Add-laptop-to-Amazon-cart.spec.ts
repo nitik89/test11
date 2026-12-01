@@ -1,4 +1,4 @@
-// test-commit 122/200
+// test-commit 123/200
 import { leapwork } from "./leapwork";
 
 leapwork.variables.set("searchAmazon", "laptop", leapwork.storage.LOCAL);
