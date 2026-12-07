@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T12:03:59.373Z",
+  "generatedAt": "2026-12-07T12:32:03.928Z",
   "repo": {
     "connectorId": 305,
     "repoSlug": "nitik89/test11",
@@ -41,6 +41,21 @@
           "repoPath": "Email Deletion and Trash Confirmation/TC-11-Delete-opened-inbox-email-and-verify-it-in-Trash.spec.ts"
         }
       ]
+    },
+    {
+      "assetId": 25398,
+      "displayId": "FD-9",
+      "name": "Knowledge Base Operations",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 25399,
+          "displayId": "TC-33",
+          "name": "Attempt to Create Knowledge Base with Duplicate Name",
+          "kind": "test-case",
+          "repoPath": "Knowledge Base Operations/TC-33-Attempt-to-Create-Knowledge-Base-with-Duplicate-Name.spec.ts"
+        }
+      ]
     }
   ],
   "files": [
@@ -59,6 +74,14 @@
       "name": "Delete opened inbox email and verify it in Trash",
       "repoPath": "Email Deletion and Trash Confirmation/TC-11-Delete-opened-inbox-email-and-verify-it-in-Trash.spec.ts",
       "parentAssetId": 23578
+    },
+    {
+      "assetId": 25399,
+      "assetKind": "test-case",
+      "displayId": "TC-33",
+      "name": "Attempt to Create Knowledge Base with Duplicate Name",
+      "repoPath": "Knowledge Base Operations/TC-33-Attempt-to-Create-Knowledge-Base-with-Duplicate-Name.spec.ts",
+      "parentAssetId": 25398
     }
   ]
 }
