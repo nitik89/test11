@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T11:12:19.141Z",
+  "generatedAt": "2026-12-07T12:03:59.373Z",
   "repo": {
     "connectorId": 305,
     "repoSlug": "nitik89/test11",
@@ -12,6 +12,21 @@
     "name": "Private Mac"
   },
   "tree": [
+    {
+      "assetId": 25391,
+      "displayId": "FD-7",
+      "name": "Authentication and Registration",
+      "kind": "folder",
+      "children": [
+        {
+          "assetId": 25392,
+          "displayId": "TC-28",
+          "name": "Attempt Login with Unregistered Credentials",
+          "kind": "test-case",
+          "repoPath": "Authentication and Registration/TC-28-Attempt-Login-with-Unregistered-Credentials.spec.ts"
+        }
+      ]
+    },
     {
       "assetId": 23578,
       "displayId": "FD-3",
@@ -29,6 +44,14 @@
     }
   ],
   "files": [
+    {
+      "assetId": 25392,
+      "assetKind": "test-case",
+      "displayId": "TC-28",
+      "name": "Attempt Login with Unregistered Credentials",
+      "repoPath": "Authentication and Registration/TC-28-Attempt-Login-with-Unregistered-Credentials.spec.ts",
+      "parentAssetId": 25391
+    },
     {
       "assetId": 23579,
       "assetKind": "test-case",
